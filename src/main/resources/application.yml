@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: samro
+  datasource:
+    url: jdbc:mysql://localhost:3306/event_agent?createDatabaseIfNotExist=true&useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
+    username: root
+    password: 
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  flyway:
+    baseline-on-migrate: true
+
+server:
+  port: 8080
+  servlet:
+    context-path: /api/v1
